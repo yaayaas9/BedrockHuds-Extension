@@ -1,0 +1,3373 @@
+{
+ "namespace": "fpshud",
+ "fps": {
+  "type": "stack_panel",
+  "orientation": "vertical",
+  "size": [
+   "100% - 6px",
+   "100%c"
+  ],
+  "$update_string": "geyseropt:cooldown:",
+  "controls": [
+   {
+    "fpshud_data": {
+     "type": "panel",
+     "size": [
+      0,
+      0
+     ],
+     "bindings": [
+      {
+       "binding_name": "#tip_text",
+       "binding_condition": "always"
+      },
+      {
+       "binding_name": "#tip_text",
+       "binding_name_override": "#preserved_text",
+       "binding_condition": "visibility_changed"
+      },
+      {
+       "binding_type": "view",
+       "source_property_name": "(not (#tip_text = #preserved_text) and not ((#tip_text - $update_string) = #tip_text))",
+       "target_property_name": "#visible"
+      }
+     ]
+    }
+   },
+   {
+    "room": {
+     "type": "panel",
+     "size": [
+      "100%",
+      68
+     ],
+     "bindings": [
+      {
+       "binding_type": "view",
+       "source_control_name": "fpshud_data",
+       "resolve_sibling_scope": true,
+       "source_property_name": "(not ((#preserved_text - 'wR') = #preserved_text))",
+       "target_property_name": "#visible"
+      }
+     ]
+    }
+   },
+   {
+    "row": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      "100%",
+      10
+     ],
+     "controls": [
+      {
+       "fpshud_data": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "bindings": [
+         {
+          "binding_name": "#tip_text",
+          "binding_condition": "always"
+         },
+         {
+          "binding_name": "#tip_text",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#tip_text = #preserved_text) and not ((#tip_text - $update_string) = #tip_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "push": {
+        "type": "panel",
+        "size": [
+         "fill",
+         1
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wS') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "waiting": {
+        "type": "label",
+        "text": "FPS: no reports from your game",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wT1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "A1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wA1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "B0": {
+        "type": "label",
+        "text": "0",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wB0') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "B1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wB1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "B2": {
+        "type": "label",
+        "text": "2",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wB2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "B3": {
+        "type": "label",
+        "text": "3",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wB3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "B4": {
+        "type": "label",
+        "text": "4",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wB4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "B5": {
+        "type": "label",
+        "text": "5",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wB5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "B6": {
+        "type": "label",
+        "text": "6",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wB6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "B7": {
+        "type": "label",
+        "text": "7",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wB7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "B8": {
+        "type": "label",
+        "text": "8",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wB8') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "B9": {
+        "type": "label",
+        "text": "9",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wB9') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "C0": {
+        "type": "label",
+        "text": "0",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wC0') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "C1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wC1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "C2": {
+        "type": "label",
+        "text": "2",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wC2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "C3": {
+        "type": "label",
+        "text": "3",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wC3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "C4": {
+        "type": "label",
+        "text": "4",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wC4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "C5": {
+        "type": "label",
+        "text": "5",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wC5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "C6": {
+        "type": "label",
+        "text": "6",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wC6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "C7": {
+        "type": "label",
+        "text": "7",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wC7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "C8": {
+        "type": "label",
+        "text": "8",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wC8') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "C9": {
+        "type": "label",
+        "text": "9",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wC9') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "D0": {
+        "type": "label",
+        "text": "0",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wD0') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "D1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wD1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "D2": {
+        "type": "label",
+        "text": "2",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wD2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "D3": {
+        "type": "label",
+        "text": "3",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wD3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "D4": {
+        "type": "label",
+        "text": "4",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wD4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "D5": {
+        "type": "label",
+        "text": "5",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wD5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "D6": {
+        "type": "label",
+        "text": "6",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wD6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "D7": {
+        "type": "label",
+        "text": "7",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wD7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "D8": {
+        "type": "label",
+        "text": "8",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wD8') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "D9": {
+        "type": "label",
+        "text": "9",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wD9') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "gap1": {
+        "type": "panel",
+        "size": [
+         4,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "w1": {
+        "type": "label",
+        "text": "FPS",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "gap2": {
+        "type": "panel",
+        "size": [
+         4,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "w2": {
+        "type": "label",
+        "text": "\u00a7f(",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "w3": {
+        "type": "label",
+        "text": "avg.",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "gap3": {
+        "type": "panel",
+        "size": [
+         4,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "E1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wE1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "F0": {
+        "type": "label",
+        "text": "0",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wF0') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "F1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wF1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "F2": {
+        "type": "label",
+        "text": "2",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wF2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "F3": {
+        "type": "label",
+        "text": "3",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wF3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "F4": {
+        "type": "label",
+        "text": "4",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wF4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "F5": {
+        "type": "label",
+        "text": "5",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wF5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "F6": {
+        "type": "label",
+        "text": "6",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wF6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "F7": {
+        "type": "label",
+        "text": "7",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wF7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "F8": {
+        "type": "label",
+        "text": "8",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wF8') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "F9": {
+        "type": "label",
+        "text": "9",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wF9') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "G0": {
+        "type": "label",
+        "text": "0",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wG0') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "G1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wG1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "G2": {
+        "type": "label",
+        "text": "2",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wG2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "G3": {
+        "type": "label",
+        "text": "3",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wG3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "G4": {
+        "type": "label",
+        "text": "4",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wG4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "G5": {
+        "type": "label",
+        "text": "5",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wG5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "G6": {
+        "type": "label",
+        "text": "6",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wG6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "G7": {
+        "type": "label",
+        "text": "7",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wG7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "G8": {
+        "type": "label",
+        "text": "8",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wG8') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "G9": {
+        "type": "label",
+        "text": "9",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wG9') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "H0": {
+        "type": "label",
+        "text": "0",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wH0') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "H1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wH1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "H2": {
+        "type": "label",
+        "text": "2",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wH2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "H3": {
+        "type": "label",
+        "text": "3",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wH3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "H4": {
+        "type": "label",
+        "text": "4",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wH4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "H5": {
+        "type": "label",
+        "text": "5",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wH5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "H6": {
+        "type": "label",
+        "text": "6",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wH6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "H7": {
+        "type": "label",
+        "text": "7",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wH7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "H8": {
+        "type": "label",
+        "text": "8",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wH8') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "H9": {
+        "type": "label",
+        "text": "9",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wH9') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "gap4": {
+        "type": "panel",
+        "size": [
+         4,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "w4": {
+        "type": "label",
+        "text": "/",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "gap5": {
+        "type": "panel",
+        "size": [
+         4,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "w5": {
+        "type": "label",
+        "text": "\u00a7f1% low",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "gap6": {
+        "type": "panel",
+        "size": [
+         4,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "I1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wI1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "J0": {
+        "type": "label",
+        "text": "0",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wJ0') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "J1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wJ1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "J2": {
+        "type": "label",
+        "text": "2",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wJ2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "J3": {
+        "type": "label",
+        "text": "3",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wJ3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "J4": {
+        "type": "label",
+        "text": "4",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wJ4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "J5": {
+        "type": "label",
+        "text": "5",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wJ5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "J6": {
+        "type": "label",
+        "text": "6",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wJ6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "J7": {
+        "type": "label",
+        "text": "7",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wJ7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "J8": {
+        "type": "label",
+        "text": "8",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wJ8') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "J9": {
+        "type": "label",
+        "text": "9",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wJ9') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "K0": {
+        "type": "label",
+        "text": "0",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wK0') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "K1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wK1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "K2": {
+        "type": "label",
+        "text": "2",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wK2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "K3": {
+        "type": "label",
+        "text": "3",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wK3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "K4": {
+        "type": "label",
+        "text": "4",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wK4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "K5": {
+        "type": "label",
+        "text": "5",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wK5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "K6": {
+        "type": "label",
+        "text": "6",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wK6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "K7": {
+        "type": "label",
+        "text": "7",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wK7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "K8": {
+        "type": "label",
+        "text": "8",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wK8') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "K9": {
+        "type": "label",
+        "text": "9",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wK9') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "L0": {
+        "type": "label",
+        "text": "0",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wL0') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "L1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wL1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "L2": {
+        "type": "label",
+        "text": "2",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wL2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "L3": {
+        "type": "label",
+        "text": "3",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wL3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "L4": {
+        "type": "label",
+        "text": "4",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wL4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "L5": {
+        "type": "label",
+        "text": "5",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wL5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "L6": {
+        "type": "label",
+        "text": "6",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wL6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "L7": {
+        "type": "label",
+        "text": "7",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wL7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "L8": {
+        "type": "label",
+        "text": "8",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wL8') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "L9": {
+        "type": "label",
+        "text": "9",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wL9') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "gap7": {
+        "type": "panel",
+        "size": [
+         4,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "w6": {
+        "type": "label",
+        "text": "/",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "gap8": {
+        "type": "panel",
+        "size": [
+         4,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "w7": {
+        "type": "label",
+        "text": "\u00a7f0.1% low",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "gap9": {
+        "type": "panel",
+        "size": [
+         4,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "M1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wM1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "N0": {
+        "type": "label",
+        "text": "0",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wN0') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "N1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wN1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "N2": {
+        "type": "label",
+        "text": "2",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wN2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "N3": {
+        "type": "label",
+        "text": "3",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wN3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "N4": {
+        "type": "label",
+        "text": "4",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wN4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "N5": {
+        "type": "label",
+        "text": "5",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wN5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "N6": {
+        "type": "label",
+        "text": "6",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wN6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "N7": {
+        "type": "label",
+        "text": "7",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wN7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "N8": {
+        "type": "label",
+        "text": "8",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wN8') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "N9": {
+        "type": "label",
+        "text": "9",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wN9') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "O0": {
+        "type": "label",
+        "text": "0",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wO0') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "O1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wO1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "O2": {
+        "type": "label",
+        "text": "2",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wO2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "O3": {
+        "type": "label",
+        "text": "3",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wO3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "O4": {
+        "type": "label",
+        "text": "4",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wO4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "O5": {
+        "type": "label",
+        "text": "5",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wO5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "O6": {
+        "type": "label",
+        "text": "6",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wO6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "O7": {
+        "type": "label",
+        "text": "7",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wO7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "O8": {
+        "type": "label",
+        "text": "8",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wO8') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "O9": {
+        "type": "label",
+        "text": "9",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wO9') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "P0": {
+        "type": "label",
+        "text": "0",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wP0') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "P1": {
+        "type": "label",
+        "text": "1",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wP1') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "P2": {
+        "type": "label",
+        "text": "2",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wP2') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "P3": {
+        "type": "label",
+        "text": "3",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wP3') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "P4": {
+        "type": "label",
+        "text": "4",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wP4') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "P5": {
+        "type": "label",
+        "text": "5",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wP5') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "P6": {
+        "type": "label",
+        "text": "6",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wP6') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "P7": {
+        "type": "label",
+        "text": "7",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wP7') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "P8": {
+        "type": "label",
+        "text": "8",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wP8') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "P9": {
+        "type": "label",
+        "text": "9",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wP9') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "w8": {
+        "type": "label",
+        "text": ")",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_control_name": "fpshud_data",
+          "resolve_sibling_scope": true,
+          "source_property_name": "(not ((#preserved_text - 'wZ8') = #preserved_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "keeper": {
+  "type": "panel",
+  "size": [
+   0,
+   0
+  ],
+  "bindings": [
+   {
+    "binding_name": "#tip_text",
+    "binding_condition": "always"
+   },
+   {
+    "binding_name": "#tip_text",
+    "binding_name_override": "#preserved_text",
+    "binding_condition": "visibility_changed"
+   },
+   {
+    "binding_type": "view",
+    "source_property_name": "(not (#tip_text = #preserved_text) and not ((#tip_text - $update_string) = #tip_text))",
+    "target_property_name": "#visible"
+   }
+  ],
+  "$update_string": "geyseropt:cooldown:"
+ },
+ "space": {
+  "type": "panel",
+  "size": [
+   "100%",
+   12
+  ],
+  "bindings": [
+   {
+    "binding_type": "view",
+    "source_control_name": "fpshud_data",
+    "resolve_sibling_scope": true,
+    "source_property_name": "(not ((#preserved_text - 'wQ') = #preserved_text))",
+    "target_property_name": "#visible"
+   }
+  ]
+ }
+}

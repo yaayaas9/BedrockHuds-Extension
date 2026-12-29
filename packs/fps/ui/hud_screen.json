@@ -1,0 +1,40 @@
+{
+ "namespace": "hud",
+ "root_panel": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_back",
+    "value": [
+     {
+      "bedrock_fps@fpshud.fps": {
+       "anchor_from": "top_left",
+       "anchor_to": "top_left",
+       "offset": [
+        3,
+        2
+       ],
+       "layer": 2
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "root_panel/chat_stack": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_front",
+    "value": [
+     {
+      "fpshud_data@fpshud.keeper": {}
+     },
+     {
+      "fpshud_space@fpshud.space": {}
+     }
+    ]
+   }
+  ]
+ }
+}

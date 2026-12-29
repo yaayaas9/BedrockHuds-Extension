@@ -1,0 +1,535 @@
+{
+ "namespace": "cordshud",
+ "place": {
+  "type": "stack_panel",
+  "orientation": "vertical",
+  "size": [
+   "100% - 6px",
+   "100%c"
+  ],
+  "controls": [
+   {
+    "cords_data": {
+     "type": "panel",
+     "size": [
+      0,
+      0
+     ],
+     "$update_string": "geyseropt:cooldown:",
+     "bindings": [
+      {
+       "binding_name": "#tip_text",
+       "binding_condition": "always"
+      },
+      {
+       "binding_name": "#tip_text",
+       "binding_name_override": "#preserved_text",
+       "binding_condition": "visibility_changed"
+      },
+      {
+       "binding_type": "view",
+       "source_property_name": "(not (#tip_text = #preserved_text) and not ((#tip_text - $update_string) = #tip_text))",
+       "target_property_name": "#visible"
+      }
+     ]
+    }
+   },
+   {
+    "map_room": {
+     "type": "panel",
+     "size": [
+      "100%",
+      68
+     ],
+     "bindings": [
+      {
+       "binding_type": "view",
+       "source_property_name": "(not ((#preserved_text - 'yM') = #preserved_text))",
+       "target_property_name": "#visible",
+       "source_control_name": "cords_data",
+       "resolve_sibling_scope": true
+      }
+     ]
+    }
+   },
+   {
+    "fps_room": {
+     "type": "panel",
+     "size": [
+      "100%",
+      11
+     ],
+     "bindings": [
+      {
+       "binding_type": "view",
+       "source_property_name": "(not ((#preserved_text - 'yN') = #preserved_text))",
+       "target_property_name": "#visible",
+       "source_control_name": "cords_data",
+       "resolve_sibling_scope": true
+      }
+     ]
+    }
+   },
+   {
+    "row": {
+     "type": "stack_panel",
+     "orientation": "horizontal",
+     "size": [
+      "100%",
+      10
+     ],
+     "controls": [
+      {
+       "cords_data": {
+        "type": "panel",
+        "size": [
+         0,
+         0
+        ],
+        "$update_string": "geyseropt:cooldown:",
+        "bindings": [
+         {
+          "binding_name": "#tip_text",
+          "binding_condition": "always"
+         },
+         {
+          "binding_name": "#tip_text",
+          "binding_name_override": "#preserved_text",
+          "binding_condition": "visibility_changed"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not (#tip_text = #preserved_text) and not ((#tip_text - $update_string) = #tip_text))",
+          "target_property_name": "#visible"
+         }
+        ]
+       }
+      },
+      {
+       "push": {
+        "type": "panel",
+        "size": [
+         "fill",
+         1
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'yT') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_A0": {
+        "type": "panel",
+        "size": [
+         1,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'yA') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_A1": {
+        "type": "panel",
+        "size": [
+         2,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'yB') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_A2": {
+        "type": "panel",
+        "size": [
+         4,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'yC') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_A3": {
+        "type": "panel",
+        "size": [
+         8,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'yD') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_A4": {
+        "type": "panel",
+        "size": [
+         16,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'yE') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_A5": {
+        "type": "panel",
+        "size": [
+         32,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'yF') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_A6": {
+        "type": "panel",
+        "size": [
+         64,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'yG') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_A7": {
+        "type": "panel",
+        "size": [
+         128,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'yH') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_A8": {
+        "type": "panel",
+        "size": [
+         256,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'yI') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "cords": {
+        "type": "label",
+        "text": "#cords",
+        "localize": false,
+        "shadow": true,
+        "color": [
+         1,
+         1,
+         1
+        ],
+        "layer": 20,
+        "offset": [
+         -1,
+         0
+        ],
+        "$update_string": "geyseropt:cooldown:",
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(#preserved_text - $update_string)",
+          "target_property_name": "#texto",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(#texto - ('%.320s' * #texto))",
+          "target_property_name": "#cords"
+         },
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'yV') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_00": {
+        "type": "panel",
+        "size": [
+         1,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'y0') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_01": {
+        "type": "panel",
+        "size": [
+         2,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'y1') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_02": {
+        "type": "panel",
+        "size": [
+         4,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'y2') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_03": {
+        "type": "panel",
+        "size": [
+         8,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'y3') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_04": {
+        "type": "panel",
+        "size": [
+         16,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'y4') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_05": {
+        "type": "panel",
+        "size": [
+         32,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'y5') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_06": {
+        "type": "panel",
+        "size": [
+         64,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'y6') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_07": {
+        "type": "panel",
+        "size": [
+         128,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'y7') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      },
+      {
+       "pad_08": {
+        "type": "panel",
+        "size": [
+         256,
+         10
+        ],
+        "bindings": [
+         {
+          "binding_type": "view",
+          "source_property_name": "(not ((#preserved_text - 'y8') = #preserved_text))",
+          "target_property_name": "#visible",
+          "source_control_name": "cords_data",
+          "resolve_sibling_scope": true
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "keeper": {
+  "type": "panel",
+  "size": [
+   0,
+   0
+  ],
+  "$update_string": "geyseropt:cooldown:",
+  "bindings": [
+   {
+    "binding_name": "#tip_text",
+    "binding_condition": "always"
+   },
+   {
+    "binding_name": "#tip_text",
+    "binding_name_override": "#preserved_text",
+    "binding_condition": "visibility_changed"
+   },
+   {
+    "binding_type": "view",
+    "source_property_name": "(not (#tip_text = #preserved_text) and not ((#tip_text - $update_string) = #tip_text))",
+    "target_property_name": "#visible"
+   }
+  ]
+ },
+ "space": {
+  "type": "panel",
+  "size": [
+   "100%",
+   12
+  ],
+  "bindings": [
+   {
+    "binding_type": "view",
+    "source_property_name": "(not ((#preserved_text - 'yS') = #preserved_text))",
+    "target_property_name": "#visible",
+    "source_control_name": "cordshud_data",
+    "resolve_sibling_scope": true
+   }
+  ]
+ }
+}

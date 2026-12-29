@@ -1,0 +1,7 @@
+id: bedrockhuds
+name: BedrockHuds
+main: yousef.huds.BedrockHuds
+api: 2.13.0
+version: ${version}
+authors:
+  - Yousef

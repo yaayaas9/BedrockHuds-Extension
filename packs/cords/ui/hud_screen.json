@@ -1,0 +1,40 @@
+{
+ "namespace": "hud",
+ "root_panel": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_back",
+    "value": [
+     {
+      "bedrock_cords@cordshud.place": {
+       "anchor_from": "top_left",
+       "anchor_to": "top_left",
+       "offset": [
+        2,
+        6
+       ],
+       "layer": 2
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "root_panel/chat_stack": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_front",
+    "value": [
+     {
+      "cordshud_data@cordshud.keeper": {}
+     },
+     {
+      "cordshud_space@cordshud.space": {}
+     }
+    ]
+   }
+  ]
+ }
+}

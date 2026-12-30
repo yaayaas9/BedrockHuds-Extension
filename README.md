@@ -4,6 +4,18 @@ A Geyser extension that shows Bedrock players their coordinates like Java, their
 
 **Not tested in a game yet.**
 
+These pictures were taken with the Fabric mods. The extension uses the same resource packs.
+
+![The FPS line, with average and lows](screenshots/fps-hud.png)
+
+![The coordinates line](screenshots/cords-hud.png)
+
+![Four pieces of armour beside the hotbar, with enchanted boots](screenshots/armor-hud.png)
+
+The armour moves over when something is in the offhand:
+
+![The armour beside a shield in the offhand slot](screenshots/armor-hud-shield.png)
+
 ## Install
 
 1. Needs Geyser 2.13.0 or newer with its integrated pack turned on, which it is unless you changed it.
